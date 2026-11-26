@@ -1,0 +1,47 @@
+export const ROLE_CONFIG = {
+  admin: {
+    role: "admin",
+    label: "Admin",
+    title: "Admin Login",
+    signupTitle: "Admin Signup",
+    description: "Manage users, projects, and the overall system",
+    iconName: "crown",
+    iconFamily: "MaterialCommunityIcons",
+    iconColor: "#E11D48",
+    iconBg: "#FFE4E6",
+    loginRoute: "AdminLogin",
+    signupRoute: "AdminSignup",
+  },
+  manager: {
+    role: "manager",
+    label: "Manager",
+    title: "Manager Login",
+    signupTitle: "Manager Signup",
+    description: "Create projects, assign tasks, and track progress",
+    iconName: "people",
+    iconFamily: "Ionicons",
+    iconColor: "#2563EB",
+    iconBg: "#DBEAFE",
+    loginRoute: "ManagerLogin",
+    signupRoute: "ManagerSignup",
+  },
+  member: {
+    role: "member",
+    label: "Member",
+    title: "Member Login",
+    signupTitle: "Member Signup",
+    description: "View assigned tasks and update progress",
+    iconName: "person",
+    iconFamily: "Ionicons",
+    iconColor: "#16A34A",
+    iconBg: "#DCFCE7",
+    loginRoute: "MemberLogin",
+    signupRoute: "MemberSignup",
+  },
+};
+
+export const ROLE_LIST = [
+  ROLE_CONFIG.admin,
+  ROLE_CONFIG.manager,
+  ROLE_CONFIG.member,
+];
